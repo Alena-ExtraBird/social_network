@@ -1,22 +1,19 @@
 package social_network;
 
 public class User {
-    String username;
-    int age;
-    int friendsCount = 0;
+    private String username;
+    private int age;
+    private int friendsCount = 0;
 
-    public void setUsername(String name) {
-        this.username = name;
+    public User(String username, int age) {
+        this.username = username;
+        this.age = age;
+        this.friendsCount = 0;
     }
 
     public String getUsername() {
         return username;
     }
-
-    public void setAge (int userAge) {
-        this.age = userAge;
-    }
-
     public int getAge () {
         return age;
     }
